@@ -1,0 +1,22 @@
+#### Tệp 6: `examples/sample_cong_van.json`
+```json
+{
+  "parent_agency": "UBND TỈNH ...",
+  "issuing_agency": "SỞ ...",
+  "doc_number": "125/CV-VP",
+  "date_line": "Ngày 13 tháng 12 năm 2026",
+  "doc_type": "",
+  "subject": "V/v triển khai ứng dụng công cụ hỗ trợ chuẩn hóa văn bản hành chính",
+  "to": "Các phòng chuyên môn, đơn vị trực thuộc",
+  "body": [
+    "Thực hiện chương trình cải cách hành chính và chuyển đổi số trong hoạt động công vụ, Văn phòng triển khai bộ công cụ mã nguồn mở hỗ trợ chuẩn hóa thể thức văn bản điện tử.",
+    "Đề nghị các phòng, đơn vị nghiên cứu áp dụng thống nhất nhằm nâng cao chất lượng và tiến độ tham mưu văn bản hành chính tại cơ quan."
+  ],
+  "cc": [
+    "Như trên",
+    "Lãnh đạo cơ quan (để b/c)",
+    "Lưu: VT, VP"
+  ],
+  "signer_role": "CHÁNH VĂN PHÒNG",
+  "signer_name": "Nguyễn Văn A"
+}
